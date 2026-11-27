@@ -1,10 +1,10 @@
-# 🏰 Hogwarts Hub
+# Hogwarts Hub
 
 Hogwarts Hub is a Hogwarts-inspired web application that recreates the experience of exploring and interacting with the magical world of Hogwarts. Built using React and modern frontend development practices, the platform combines themed content, community interaction, and immersive navigation into a single user experience.
 
 ---
 
-## ✨ Project Overview
+##  Project Overview
 
 Hogwarts Hub allows users to register, log in, explore Hogwarts locations, discover historical figures from the wizarding world, participate in themed communities, and stay updated with upcoming events.
 
@@ -12,23 +12,23 @@ The project was developed as part of my journey in full-stack web development an
 
 ---
 
-## 🚀 Features
+##  Features
 
-### 🔐 Authentication System
+###  Authentication System
 
 * User Registration
 * User Login
 * Logout functionality
 * Protected user experience after authentication
 
-### 🧙 Founders & Headmasters Section
+### Founders & Headmasters Section
 
 * Dedicated pages for Hogwarts founders
 * Interactive founder navigation from the homepage
 * Headmasters slideshow
 * Individual information pages for each headmaster
 
-### 🏰 Hogwarts Grounds Explorer
+###  Hogwarts Grounds Explorer
 
 * Interactive slideshow of Hogwarts locations
 * Dedicated pages for:
@@ -43,7 +43,7 @@ The project was developed as part of my journey in full-stack web development an
   * Hogsmeade Station
 * Location galleries with facts and descriptions
 
-### 👥 Community Hub
+###  Community Hub
 
 Users can explore themed communities such as:
 
@@ -60,12 +60,12 @@ Community features include:
 * Comments
 * Pre-populated discussions from wizarding world characters
 
-### 📅 Events Section
+###  Events Section
 
 * Upcoming Hogwarts-themed events
 * Event information and announcements
 
-### 🎨 User Interface
+###  User Interface
 
 * Responsive design
 * Reusable React components
@@ -74,7 +74,7 @@ Community features include:
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 
@@ -106,7 +106,7 @@ src/
 
 ---
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -120,7 +120,7 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 🚧 Future Improvements
+##  Future Improvements
 
 * Backend integration
 * Database connectivity
