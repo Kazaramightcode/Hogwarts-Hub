@@ -9,8 +9,6 @@ function Login() {
 
   function handleLogin() 
   {
-  console.log(email);
-  console.log(password);
   if (email === "" || password === "") 
     {
         alert("Please fill all fields");
@@ -48,8 +46,6 @@ function Login() {
         Login
       </button>
       
-      <p>Email: {email}</p>
-      <p>Password: {password}</p>
     </div>
   );
 }

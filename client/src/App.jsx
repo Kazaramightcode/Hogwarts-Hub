@@ -9,9 +9,9 @@ import SPEW from "./Pages/SPEW";
 import Duelling from "./Pages/Duelling";
 import Potions from "./Pages/Potions";
 import Hogsmeade from "./Pages/Hogsmeade";
-import Events from "./pages/Events";
+import Events from "./Pages/Events";
 import Profile from "./Pages/Profile";
-import GodricGryffindor from "./pages/GodricGryffindor";
+import GodricGryffindor from "./Pages/GodricGryffindor";
 import RowenaRavenclaw from "./Pages/RowenaRavenclaw";
 import HelgaHufflepuff from "./Pages/HelgaHufflepuff";
 import SalazarSlytherin from "./Pages/SalazarSlytherin";
@@ -59,7 +59,7 @@ function App() {
         <Route path="/phineas" element={<PhineasBlack/>} />
         <Route path="/great-hall" element={<GreatHall/>} />
         <Route path="/castle" element={<HogwartsCastle/>} />
-        <Route path="/lake" elemet={<BlackLake/>} />
+        <Route path="/lake" element={<BlackLake/>} />
         <Route path="/tower" element={<AstronomyTower/>} />
         <Route path="/green" element={<Greenhouses/>} />
         <Route path="/pitch" element={<QuidditchPitch/>} />
